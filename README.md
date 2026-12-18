@@ -110,7 +110,7 @@ applytrack/
 
 ### 1. Clone the Repository
 ```bash
-git clone <your-public-github-repo-url>
+git clone https://github.com/sahiljalak2004-cyber/applytrack.git
 cd applytrack
 ```
 
